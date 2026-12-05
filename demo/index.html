@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AegisX Subscription Panel - Demo</title>
+  <link rel="stylesheet" href="../web/assets/css/premium.css">
+</head>
+<body class="premium-theme">
+  <div id="app"></div>
+
+  <!-- Demo data (fake values, same shape the real 3x-ui page receives) -->
+  <script>
+    (function () {
+      var GB = 1024 * 1024 * 1024;
+      var now = Date.now();
+      window.__SUB_PAGE_DATA__ = {
+        sId: "demo_user",
+        totalByte: 100 * GB,
+        uploadByte: Math.floor(8.4 * GB),
+        downloadByte: Math.floor(41.7 * GB),
+        expire: Math.floor(now / 1000) + 30 * 86400,   // 30 days from now (seconds)
+        lastOnline: now - 5 * 60 * 1000,               // 5 minutes ago
+        subUrl: "https://demo.example.com:2096/sub/demo123",
+        links: [
+          "vless://11111111-2222-3333-4444-555555555555@demo.example.com:443?type=ws&security=tls&path=%2F#Demo-SG-1-100GB-30d",
+          "vless://11111111-2222-3333-4444-555555555555@demo.example.com:8443?type=grpc&security=tls#Demo-LK-1-100GB-30d",
+          "trojan://demopassword@demo.example.com:443?security=tls&type=tcp#Demo-US-1"
+        ]
+      };
+    })();
+  </script>
+
+  <!-- QR library from CDN (the real build bundles it locally) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script src="../web/assets/js/subscription.js"></script>
+</body>
+</html>
