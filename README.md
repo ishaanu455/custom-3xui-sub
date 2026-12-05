@@ -6,6 +6,12 @@
 
 > **Professional subscription dashboard for 3x‑ui** – auto‑refresh, smart node name cleaning, WhatsApp/Telegram support, and a beautiful modern UI.
 
+<p align="center">
+  <a href="https://ishaanu455.github.io/custom-3xui-sub/demo/">
+    <img src="https://img.shields.io/badge/🔴_LIVE_DEMO-Click_to_View-22c55e?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
+
 ---
 
 ## ✨ Features
@@ -49,11 +55,11 @@ sudo bash -c "$(curl -sSL https://raw.githubusercontent.com/ishaanu455/custom-3x
 
 ---
 
-## 🖼️ Preview
+## 🖼️ Live Demo
 
-| Light Mode | Dark Mode |
-|------------|-----------|
-| *(screenshot placeholder)* | *(screenshot placeholder)* |
+👉 **[Open the live demo](https://ishaanu455.github.io/custom-3xui-sub/demo/)**
+
+Built with dummy data so you can try everything: dark/light mode, QR code, copy link and language switch. Open it on your phone to see the mobile view too.
 
 ---
 
